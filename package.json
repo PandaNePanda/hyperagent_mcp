@@ -1,0 +1,37 @@
+{
+  "name": "hyperagent-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local MCP and OpenAI-compatible bridge for Fable 5 and GPT-5.6 Sol through a Hyperagent browser session",
+  "bin": {
+    "hyperagent-mcp": "dist/src/index.js"
+  },
+  "files": [
+    "dist/src",
+    "scripts/provider-service.mjs",
+    "README.md",
+    "cookies.example.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/src/index.js",
+    "provider": "node dist/src/provider-server.js",
+    "provider:start": "node scripts/provider-service.mjs start",
+    "provider:stop": "node scripts/provider-service.mjs stop",
+    "provider:status": "node scripts/provider-service.mjs status",
+    "prepack": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.130",
+    "typescript": "^5.9.3"
+  }
+}

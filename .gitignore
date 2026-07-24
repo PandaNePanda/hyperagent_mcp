@@ -1,0 +1,14 @@
+cookies.md
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+*.log
+*.tgz
+.DS_Store
+.idea/
+.vscode/
+.hyperagent-provider.pid
+.hyperagent-provider.log
